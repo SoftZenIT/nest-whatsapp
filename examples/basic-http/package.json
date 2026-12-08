@@ -13,7 +13,7 @@
     "@nestjs/core": "^11.1.18",
     "@nestjs/microservices": "^11.1.19",
     "@nestjs/platform-express": "^11.1.26",
-    "@nestjs/terminus": "^11.0.0",
+    "@nestjs/terminus": "^12.2.0",
     "body-parser": "^2.2.2",
     "dotenv": "^17.4.2",
     "express-rate-limit": "^8.6.0",
