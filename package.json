@@ -98,7 +98,7 @@
     "@nestjs/common": "^11",
     "@nestjs/config": ">=3 <5",
     "@nestjs/core": "^11",
-    "@nestjs/event-emitter": "^3",
+    "@nestjs/event-emitter": "^12",
     "@nestjs/microservices": "^11",
     "@nestjs/terminus": "^11",
     "@nestjs/testing": "^11",
