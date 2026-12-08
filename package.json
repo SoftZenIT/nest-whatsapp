@@ -91,7 +91,7 @@
     "@angular-devkit/core": "^22.0.0",
     "@angular-devkit/schematics": "^21.2.3",
     "@angular-devkit/schematics-cli": "^22.0.0",
-    "@commitlint/cli": "^20.5.0",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.0.1",
     "@eslint/js": "^10.0.1",
     "@nestjs/axios": "^4.0.1",
