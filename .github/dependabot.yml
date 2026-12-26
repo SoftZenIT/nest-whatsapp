@@ -5,14 +5,38 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    groups:
+      nestjs:
+        patterns:
+          - '@nestjs/*'
+    ignore:
+      - dependency-name: '@nestjs/*'
+        update-types:
+          - 'version-update:semver-major'
   - package-ecosystem: npm
     directory: '/examples/basic-http'
     schedule:
       interval: weekly
+    groups:
+      nestjs:
+        patterns:
+          - '@nestjs/*'
+    ignore:
+      - dependency-name: '@nestjs/*'
+        update-types:
+          - 'version-update:semver-major'
   - package-ecosystem: npm
     directory: '/examples/microservice'
     schedule:
       interval: weekly
+    groups:
+      nestjs:
+        patterns:
+          - '@nestjs/*'
+    ignore:
+      - dependency-name: '@nestjs/*'
+        update-types:
+          - 'version-update:semver-major'
   - package-ecosystem: github-actions
     directory: '/'
     schedule:
