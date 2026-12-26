@@ -115,6 +115,8 @@
     "@types/node": "^25.5.0",
     "@typescript-eslint/eslint-plugin": "^8.57.2",
     "@typescript-eslint/parser": "^8.57.2",
+    "conventional-commits-filter": "^6.0.1",
+    "conventional-commits-parser": "^7.1.6",
     "eslint": "^10.1.0",
     "globals": "^17.4.0",
     "is-ci": "^3.0.1",
